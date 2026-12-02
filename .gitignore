@@ -1,0 +1,15 @@
+api.env
+*.env
+!api.env.example
+backups/
+artifacts/
+.claude/settings.local.json
+# Steam IDs / ban lists / logs from servers stay local (public repo)
+mirror/**/admin_steam_ids.json
+mirror/**/banned_*.json
+mirror/**/whitelisted_steam_ids.json
+mirror/**/Logs/
+mirror/**/core
+# Configs with secrets: EditorPassword in every CompetitiveAdjustments file, upload token in doma_stats (Pugs 1)
+mirror/**/config/CompetitiveAdjustments*.json
+mirror/**/config/doma_stats/

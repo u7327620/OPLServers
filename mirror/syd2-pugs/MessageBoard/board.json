@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "showOnJoin": true,
+  "openDelayMs": 0,
+  "title": "Welcome to OPL",
+  "subtitle": "Server info, announcements, and quick links",
+  "footerNote": "",
+  "tabs": [
+    {
+      "id": "season5",
+      "label": "OPL Season 5",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "OPL Season 5"
+        },
+        {
+          "type": "announcementBox",
+          "tone": "info",
+          "title": "Season 5 is underway!",
+          "text": "OPL Season 5 is being played now, so come watch some great hockey!<br><br>Schedules, results, standings and stats are all on the OPL website: oce.puckleague.com"
+        },
+        {
+          "type": "spacer",
+          "height": 10
+        },
+        {
+          "type": "buttonRow",
+          "title": "",
+          "buttons": [
+            {
+              "label": "OPL Website",
+              "url": "https://oce.puckleague.com"
+            },
+            {
+              "label": "OPL Discord",
+              "url": "https://discord.gg/TTepk2PW"
+            }
+          ]
+        },
+        {
+          "type": "spacer",
+          "height": 16
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text": "Season 4 Hall of Fame"
+        },
+        {
+          "type": "announcementBox",
+          "tone": "success",
+          "titleTone": "#FFD166",
+          "title": "Division 1 Champions: The Bunbury Icers",
+          "text": "Congratulations to The Bunbury Icers, Season 4 Division 1 champions! They took down Wallbang Warriors in the Grand Final."
+        },
+        {
+          "type": "spacer",
+          "height": 10
+        },
+        {
+          "type": "announcementBox",
+          "tone": "success",
+          "titleTone": "#FFD166",
+          "title": "Division 2 Champions: Ballarat Bandits",
+          "text": "Congratulations to Ballarat Bandits, Season 4 Division 2 champions! They took down Bussleton Bogans in the Grand Final."
+        },
+        {
+          "type": "spacer",
+          "height": 10
+        },
+        {
+          "type": "announcementBox",
+          "tone": "info",
+          "title": "Division 1 Awards",
+          "text": "",
+          "blocks": [
+            {
+              "type": "bulletList",
+              "items": [
+                "MVP: PLAYER #48 \"Kmart\" (Wallbang Warriors) - 32G 12A in 24 GP",
+                "Top Scorer: PLAYER #48 \"Kmart\" (Wallbang Warriors) - 44 points",
+                "Best Goalie: Tita (Wallbang Warriors) - 22 wins, .915 SV%"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "spacer",
+          "height": 10
+        },
+        {
+          "type": "announcementBox",
+          "tone": "info",
+          "title": "Division 2 Awards",
+          "text": "",
+          "blocks": [
+            {
+              "type": "bulletList",
+              "items": [
+                "MVP: Raxe (Ballarat Bandits) - 22G 13A in 24 GP",
+                "Top Scorer: Raxe (Ballarat Bandits) - 35 points",
+                "Best Goalie: BeanThatJuice (Floor Bang Warriors) - 15 wins, .864 SV%"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "spacer",
+          "height": 10
+        },
+        {
+          "type": "buttonRow",
+          "title": "",
+          "buttons": [
+            {
+              "label": "OPL Hall of Fame",
+              "url": "https://oce.puckleague.com/hall-of-fame"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "blocks": [
+        {
+          "type": "heading",
+          "title": "",
+          "text": "We Are the Oceanic Puck League!",
+          "tone": "",
+          "titleTone": "",
+          "textTone": "",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [],
+          "blocks": []
+        },
+        {
+          "type": "paragraph",
+          "title": "",
+          "text": "OPL is home to Puck in the Oceania region, offering a spaces for both competitive and casual puck play",
+          "tone": "",
+          "titleTone": "",
+          "textTone": "",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [],
+          "blocks": []
+        },
+        {
+          "type": "announcementBox",
+          "title": "Server Notice",
+          "text": "OPL runs competitive seasons, and Season 5 is being played now! Check oce.puckleague.com for schedules, results and stats.",
+          "tone": "info",
+          "titleTone": "",
+          "textTone": "",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [],
+          "blocks": []
+        },
+        {
+          "type": "collapsibleSection",
+          "title": "What to look for here?",
+          "text": "",
+          "tone": "neutral",
+          "titleTone": "",
+          "textTone": "",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [],
+          "blocks": [
+            {
+              "type": "bulletList",
+              "title": "",
+              "text": "",
+              "tone": "",
+              "titleTone": "",
+              "textTone": "",
+              "defaultExpanded": true,
+              "height": 12,
+              "items": [
+                "League or community overview",
+                "How players should use the server",
+                "Where to find rules, Discord, or schedules"
+              ],
+              "ruleItems": [],
+              "buttons": [],
+              "blocks": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "label": "Rules",
+      "blocks": [
+        {
+          "type": "announcementBox",
+          "title": "Keep it fun",
+          "text": "Rules to be updated.",
+          "tone": "warning",
+          "titleTone": "",
+          "textTone": "",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [],
+          "blocks": []
+        },
+        {
+          "type": "ruleList",
+          "title": "",
+          "text": "",
+          "tone": "",
+          "titleTone": "",
+          "textTone": "",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [
+            {
+              "title": "Respect",
+              "text": "Treat everyone well and keep chat readable."
+            },
+            {
+              "title": "Sportsmanship",
+              "text": "Avoid griefing, crease harassment, and deliberate disruption."
+            },
+            {
+              "title": "Cheating",
+              "text": "No exploits, hacks, or anything that gives an unfair advantage."
+            }
+          ],
+          "buttons": [],
+          "blocks": []
+        }
+      ]
+    }
+  ]
+}

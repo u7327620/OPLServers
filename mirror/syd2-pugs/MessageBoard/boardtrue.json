@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "showOnJoin": true,
+  "openDelayMs": 0,
+  "title": "Welcome to OPL",
+  "subtitle": "Server info, announcements, and quick links",
+  "footerNote": "",
+  "tabs": [
+    {
+      "id": "about",
+      "label": "About",
+      "blocks": [
+        {
+          "type": "heading",
+          "title": "",
+          "text": "Welcome",
+          "tone": "info",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [],
+          "blocks": []
+        },
+        {
+          "type": "paragraph",
+          "title": "",
+          "text": "Community Link! Come join OPL and get involved!",
+          "tone": "info",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [],
+          "blocks": []
+        },
+        {
+          "type": "buttonRow",
+          "title": "",
+          "text": "",
+          "tone": "info",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [
+            {
+              "label": "Discord",
+              "url": "https://discord.gg/HZWFFky5"
+            }
+          ],
+          "blocks": []
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "label": "Rules",
+      "blocks": [
+        {
+          "type": "announcementBox",
+          "title": "Keep it fun",
+          "text": "To Be Populated",
+          "tone": "warning",
+          "defaultExpanded": true,
+          "height": 12,
+          "items": [],
+          "ruleItems": [],
+          "buttons": [],
+          "blocks": []
+        }
+      ]
+    }
+  ]
+}
