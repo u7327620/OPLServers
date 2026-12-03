@@ -33,7 +33,7 @@ Fix, and on Pugs 1 and Pugs 2 the replay mod) live in `/config/Archived Configs/
 ## Identical on all 7 (safe to push one version everywhere)
 
 `/start_server.sh`, `/public_game_mode_config.json`, `/config/PakSkatingConfig.json`, `/config/muteconfig.json`,
-`/config/OPLServerOptimiser/OPLServerOptimiser.json`,
+`/config/OPLCompModsPatch/OPLCompModsPatch.json`, `/config/OPLServerOptimiser/OPLServerOptimiser.json`,
 `/config/OPLCelebrationStamina/OPLCelebrationStamina.json`, `/config/OPLServerBanners/SettingsPresets.json`.
 
 Plugin DLLs are the same build on all 7, with these exceptions:
