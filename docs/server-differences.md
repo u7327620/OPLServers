@@ -36,10 +36,6 @@ Fix, and on Pugs 1 and Pugs 2 the replay mod) live in `/config/Archived Configs/
 `/config/OPLServerOptimiser/OPLServerOptimiser.json`,
 `/config/OPLCelebrationStamina/OPLCelebrationStamina.json`, `/config/OPLServerBanners/SettingsPresets.json`.
 
-`/config/OPLCompModsPatch/OPLCompModsPatch.json` is identical on all 7 except `DisableCrouchTwist`: `false` on League 2
-only (set in-game with `/set DisableCrouchTwist false` on 2026-12-03 00:34 UTC), `true` everywhere else. When `true`,
-OPLCompModsPatch skips CompetitiveAdjustments' sliding-twist handler, so `EnableTwistWhileSliding` is ignored.
-
 Plugin DLLs are the same build on all 7, with these exceptions:
 - RGM: `OPLCelebrationStamina.dll.disabled` (disabled; enabled everywhere else). Intentional: RGM is a test server.
 - Pugs 2: `SmartAIGoalies` plugin (only server that has it).
