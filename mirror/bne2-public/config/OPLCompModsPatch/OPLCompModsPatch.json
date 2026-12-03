@@ -1,0 +1,74 @@
+{
+  "SchemaVersion": 6,
+  "RestorationPatches": {
+    "CompetitiveSkating": {
+      "Countersteering": {
+        "CountersteerDamping": true,
+        "CountersteerLowSpeedPush": true
+      },
+      "Crossovers": {
+        "CrossoverTimingWindow": true,
+        "CrossoverBaseBoostFormula": true,
+        "CrossoverYawBonusFormula": true
+      },
+      "Carving": {
+        "CarveTurnMultiplierFormula": true,
+        "CarveLateralSpeedTransfer": true
+      },
+      "LateralMovement": {
+        "ChargeSpeedBonus": true,
+        "ReleasedThrustSpeedTransfer": true,
+        "PassiveSpeedTransfer": true
+      },
+      "SpeedLimits": {
+        "GroundCapHistory": true,
+        "OpponentAssists": true
+      },
+      "Turning": {
+        "VelocityRotation": true,
+        "YawSpeedScrub": true,
+        "TurnInputRequirement": true
+      }
+    },
+    "CompetitiveAdjustments": {
+      "Movement": {
+        "DisableCrouchTwist": false
+      },
+      "Puck": {
+        "MassProperties": {
+          "GroundedCentreOfMass": true,
+          "FreeInertiaTensor": true
+        },
+        "AirbornePhysics": {
+          "AirDrag": true,
+          "AirDragOrientationFactor": true,
+          "GravityShaping": true
+        },
+        "StickContacts": {
+          "IncidentalDampening": true,
+          "LaunchCap": true,
+          "LaunchCapRandomization": true
+        }
+      }
+    },
+    "Integration": {
+      "Tackles": {
+        "SpawnDefaults": {
+          "SpawnTackleSpeedThreshold": true,
+          "SpawnTackleForceThreshold": true,
+          "SpawnTackleBounceLimit": true,
+          "SpawnTackleForceMultiplier": true
+        },
+        "OplReapplication": {
+          "OplTackleSpeedThreshold": true,
+          "OplTackleForceThreshold": true,
+          "OplTackleBounceLimit": true,
+          "OplTackleForceMultiplier": true
+        }
+      },
+      "ExecutionOrder": {
+        "FallAfterSkating": true
+      }
+    }
+  }
+}
