@@ -36,8 +36,9 @@ Fix, and on Pugs 1 and Pugs 2 the replay mod) live in `/config/Archived Configs/
 `/config/OPLServerOptimiser/OPLServerOptimiser.json`,
 `/config/OPLCelebrationStamina/OPLCelebrationStamina.json`, `/config/OPLServerBanners/SettingsPresets.json`.
 
-`/config/OPLCompModsPatch/OPLCompModsPatch.json` is identical on all 7 except `DisableCrouchTwist`, which is `false` on the
-5 non-test servers and `true` on RGM and Pugs 2 (see "Settings that are the same everywhere by decision").
+`/config/OPLCompModsPatch/OPLCompModsPatch.json` is identical on all 7 except `DisableCrouchTwist`: `false` on League 2
+only (set in-game with `/set DisableCrouchTwist false` on 2026-12-03 00:34 UTC), `true` everywhere else. When `true`,
+OPLCompModsPatch skips CompetitiveAdjustments' sliding-twist handler, so `EnableTwistWhileSliding` is ignored.
 
 Plugin DLLs are the same build on all 7, with these exceptions:
 - RGM: `OPLCelebrationStamina.dll.disabled` (disabled; enabled everywhere else). Intentional: RGM is a test server.
@@ -118,15 +119,9 @@ All decided 2026-12-02. These apply to the 5 non-test servers; RGM and Pugs 2 ar
 | `CompetitiveAdjustments.json` `Dashfall.EnableTwistWhileSliding` | false |
 | `CompetitiveAdjustments.json` `CompAdjust.StickSpinFatigueEnabled` | false |
 | `doma_stats/serverconfig.json` `WriteNetworkPerformanceJson` | false |
-| `OPLCompModsPatch.json` `RestorationPatches.CompetitiveAdjustments.Movement.DisableCrouchTwist` | false (decided 2026-12-03) |
 
 Uploaded 2026-12-02 19:52 to League 1, League 2, Pugs 1 (live, `.default`, `.tweaks`), Public 1 and Public Brisbane.
 In effect on all 5: League 2 restarted 2026-12-02 22:27, the other 4 on 2026-12-03 09:40, all with clean plugin loads.
-
-`DisableCrouchTwist`: when `true`, OPLCompModsPatch skips CompetitiveAdjustments' sliding-twist handler entirely, so
-`EnableTwistWhileSliding` is ignored. League 2 was switched live on 2026-12-03 00:34 UTC with the in-game admin command
-`/set DisableCrouchTwist false` (applies at once and saves the file). League 1, Pugs 1, Public 1 and Public Brisbane had
-the file uploaded 2026-12-03 11:41 AEDT without a restart: they load it on their next start.
 
 `WriteNetworkPerformanceJson` is absent from the older `doma_stats` file on Public 1 and Public Brisbane. Whether a
 missing key means off isn't verified; check their logs or add the key as `false`.

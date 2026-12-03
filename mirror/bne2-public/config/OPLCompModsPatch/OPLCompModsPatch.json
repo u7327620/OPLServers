@@ -32,7 +32,7 @@
     },
     "CompetitiveAdjustments": {
       "Movement": {
-        "DisableCrouchTwist": false
+        "DisableCrouchTwist": true
       },
       "Puck": {
         "MassProperties": {
