@@ -11,7 +11,7 @@ mirror/**/whitelisted_steam_ids.json
 mirror/**/Logs/
 mirror/**/core
 # Configs with secrets: EditorPassword in every CompetitiveAdjustments file, upload token in doma_stats (Pugs 1)
-mirror/**/config/CompetitiveAdjustments*.json
+mirror/**/CompetitiveAdjustments*.json
 mirror/**/config/doma_stats/
 # Server join password on League 1, League 2, Pugs 1 and Pugs 2
 mirror/**/server_config.json
