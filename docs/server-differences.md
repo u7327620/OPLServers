@@ -36,8 +36,7 @@ Public Brisbane is on a much smaller host plan than the rest: 700 MiB disk and 7
 Decided by the user 2026-12-12: League and League 2 have the **same settings except `name` and `port`** in
 `/server_config.json`. Any settings change to one goes to the other too. This overrides "never copy one server's file
 onto another" for this pair. Done and checked on 2026-12-12, after League 2's first start on B1572.4. The tables below
-don't list League 2; read its values from the League column. One open difference: League has an admin that League 2
-doesn't (in `/admin_steam_ids.json`). OPL Stats adds another `post`/`crossbar` pair to `PostNameFilters` in
+don't list League 2; read its values from the League column. The admin lists match too since 2026-12-12. OPL Stats adds another `post`/`crossbar` pair to `PostNameFilters` in
 `doma_stats/serverconfig.json` on every start, so that list differs harmlessly. Per-server data stays separate: `doma_stats/domastats_*.json`, `BlockCounter.json`, `/stats/`.
 
 ## Identical on all 4

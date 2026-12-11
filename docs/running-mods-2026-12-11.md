@@ -3,6 +3,10 @@
 Read live from each server's `/Logs/Puck.log`, `/Plugins/` and `/server_config.json`. The previous snapshot is
 `running-mods-2026-12-03.md` (7 servers, before the update).
 
+**Update 2026-12-12 (23:44 to 23:50 UTC on the 11th):** League 2 was updated and started with League's mods and settings.
+League, Pugs 1, Public 1 and Pugs 2 were restarted to load the MaxPractice update of 2026-12-11. All 5 are ready on
+B1572.4 with every mod enabled, and Pugs 2 is now on the same mod versions as the rest. The tables below are from before that.
+
 | Server | Alias | Last start (UTC) | State |
 |---|---|---|---|
 | League 1 | `syd4-league` | 2026-12-11 07:33 | running, 9 server mods (ShootoutMod turned on at this restart) |
