@@ -19,6 +19,21 @@ uploading, overwriting, deleting or renaming files, sending power signals (resta
 The change scripts are also dry-run by default and only act with `-Apply`. Project settings make Claude Code prompt
 before any `-Apply` command, as a second safeguard. That prompt does **not** replace asking in chat first.
 
+## Server names: use the in-game name
+
+When talking to the user, call each server by the middle part of its in-game name (`name` in `/server_config.json`),
+e.g. "OPL | Public 1 | Sydney 360Hz" is **Public 1**. Don't use the alias or panel name in messages; aliases are only
+for script calls. If a live `name` has changed, use the new one and update this table.
+
+| Say | Alias |
+|---|---|
+| **League** | `syd4-league` |
+| **PUGS** | `syd2-pugs` |
+| **Public 1** | `syd1-public` |
+| **Testing/Dev Server** (called "Pugs 2" in older docs) | `syd2-pugs2` |
+| **League 2** (offline) | `syd3-league2` |
+| **Public** (offline, Brisbane; say "Public (Brisbane)") | `bne2-public` |
+
 ## Scripts (`scripts\`, run from the project root in PowerShell)
 
 `-Server` accepts an alias, a role (`public`, `pugs`, `league`, `test`), `all`, or a comma list (`syd1-public,syd2-pugs`).
