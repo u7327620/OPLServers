@@ -31,8 +31,8 @@ for script calls. If a live `name` has changed, use the new one and update this 
 | **PUGS** | `syd2-pugs` |
 | **Public 1** | `syd1-public` |
 | **Testing/Dev Server** (called "Pugs 2" in older docs) | `syd2-pugs2` |
-| **League 2** (offline) | `syd3-league2` |
-| **Public** (offline, Brisbane; say "Public (Brisbane)") | `bne2-public` |
+| **League 2** | `syd3-league2` |
+| **Public (Brisbane)** (in-game just "Public") | `bne2-public` |
 
 ## Scripts (`scripts\`, run from the project root in PowerShell)
 
