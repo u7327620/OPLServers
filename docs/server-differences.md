@@ -46,8 +46,8 @@ DomaGoaliePracTough) were packed into `.tar.gz` archives on 2026-12-08..10 on Le
 | | League 1 | Pugs 1 | Public 1 | Pugs 2 |
 |---|---|---|---|---|
 | SingleGoalieDoma | ✅ (`/Plugins/SingleGoalie/`) | **empty folder, not loaded** | ✅ | – |
-| Old OPL plugins | archived | archived | archived | ✅ still loaded |
-| SmartAIGoalies | – | – | – | ✅ |
+| Old OPL plugins | archived | archived | archived | `.dll.disabled` since 2026-12-08 |
+| SmartAIGoalies | – | – | – | `.dll.disabled` |
 
 ## Server identity: `/server_config.json`
 
@@ -59,7 +59,7 @@ DomaGoaliePracTough) were packed into `.tar.gz` archives on 2026-12-08..10 on Le
 | 3683931648 | DomaWaterBottle | off (listed twice) | off (listed twice) | on, client-req | listed twice: off, then on ¹ |
 | 3670938826 | CompetitiveSkating (replaced by OPLSkating) | off | off | – | – |
 | 3726818657 | PuckReplayMod | off | off | off | – |
-| 3630067097 | ShootoutMod | off | off | off | off |
+| 3630067097 | ShootoutMod | **on** (since 2026-12-11 07:33 UTC) | off | off | off |
 | 3823202581, 3826793499 | OPLSkillTrees, OPLGamemodes | – | – | – | off |
 
 ¹ Pugs 2 loads it. The duplicate entries are harmless on the others but untidy.

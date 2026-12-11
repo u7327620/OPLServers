@@ -67,8 +67,8 @@ loaded where is in `docs/running-mods-2026-12-11.md`.
 
 Since the B1572 update almost everything runs as Workshop mods (OPLSkating, CompetitiveAdjustments, OPLServerBanners,
 ...). The old OPL plugin DLLs are archived as `.tar.gz` in `/Plugins/` on League 1, Pugs 1 and Public 1; only
-SingleGoalieDoma is a live plugin there. Pugs 2 still runs the old plugins. Their `/config/<Plugin>/` folders below
-are left on disk but unused on the other three.
+SingleGoalieDoma is a live plugin there (Pugs 1's folder is empty). On Pugs 2 they are all renamed `.dll.disabled`. So
+no running server loads them, and their `/config/<Plugin>/` folders below are left on disk but unused.
 
 - `/server_config.json`: main server config (name, port, password, Workshop mod list). `/public_game_mode_config.json`
   holds the game mode. `/start_server.sh` is the launch script. `/server_configuration.json` is empty and unused.
@@ -84,8 +84,9 @@ are left on disk but unused on the other three.
 - `/config/OPLSkating.json` (OPLSkating physics) and `/config/SingleGoalieDoma.json` are the configs of the new mods.
 - `/config/doma_stats/serverconfig.json` on syd2-pugs holds an upload auth token, and every
   `/config/CompetitiveAdjustments*.json` holds a non-empty `EditorPassword`. Both are gitignored in `mirror\`.
-- `/MessageBoard/board.json`: the join MOTD / welcome panel. As of 2026-12-11 the MessageBoard mod is not loaded on
-  any server, so this file currently does nothing. Format is in `/MessageBoard/README.txt`.
+- `/MessageBoard/board.json`: the join MOTD / welcome panel (F11 reopens it). It's a feature of OPL Companion
+  (`OPLServerBanners.dll`, 3726105987) and logs nothing. It's re-read on every open, so edits need no restart. Format is
+  in `/MessageBoard/README.txt`.
 - `/Plugins/<PluginName>/`: one folder per plugin, holding its DLL(s). From B1572 the loader first looks in
   `/Plugins/<PluginName>/B1572/` and otherwise logs a harmless "has no B1572 directory" warning and loads the folder
   root. Some DLLs are deliberately `.dll.disabled`. List the folder before replacing a DLL.
