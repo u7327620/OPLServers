@@ -1,0 +1,13 @@
+{
+  "SchemaVersion": 1,
+  "ToggleKeybind": "\u003CKeyboard\u003E/f9",
+  "GoalieTrackCycleKeybind": "\u003CKeyboard\u003E/f10",
+  "GoalieTrackCycleNativeKeyBind": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f10",
+    "Interactions": ""
+  },
+  "TogglePresetAId": "",
+  "TogglePresetBId": "",
+  "Presets": []
+}

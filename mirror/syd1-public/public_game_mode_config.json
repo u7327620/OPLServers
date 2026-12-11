@@ -1,0 +1,19 @@
+{
+  "phaseDurationMap": {
+    "None": 0,
+    "Warmup": 3600,
+    "PreGame": 5,
+    "FaceOff": 3,
+    "Play": 300,
+    "BlueScore": 5,
+    "RedScore": 5,
+    "Replay": 15,
+    "Intermission": 12,
+    "GameOver": 10,
+    "PostGame": 10
+  },
+  "spawnDelay": 5,
+  "maxPeriods": 3,
+  "goalSlowMotion": true,
+  "goalieCreaseProtection": false
+}

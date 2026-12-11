@@ -1,0 +1,135 @@
+{
+  "SchemaVersion": 6,
+  "Game": {
+    "LogChatCommands": true,
+    "LogChatMessages": true,
+    "LogServerEvents": true,
+    "GroupCharacterLifecycleLogs": true,
+    "GroupPuckBatchLogs": true,
+    "SkipEmptyCharacterTeardown": true,
+    "SkipGoalieNetcodeUpdates": true,
+    "SkipGoaliePhysicsSnapshots": true,
+    "ReusePlayerLookCalculations": true,
+    "SuspendServerPresentation": true,
+    "FrameTcpPreviewRequests": true
+  },
+  "GameModes": {
+    "StreamlineGameModesHandshake": true,
+    "OptimiseGameModesPads": true,
+    "ReplyToGameModesOptIn": true
+  },
+  "SkillTrees": {
+    "StreamlineSkillTreesHandshake": true,
+    "OptimiseSkillTreesPads": true,
+    "ReplyToSkillTreesOptIn": true
+  },
+  "MuteMod": {
+    "SkipIdleFreezeChecks": true,
+    "UseNativeMuteAdmins": true,
+    "ScheduleMuteMaintenance": true
+  },
+  "Banners": {
+    "SuspendIdleBannersMaintenance": true
+  },
+  "Audio": {
+    "SuspendIdleAudioUpdates": true,
+    "ImmediateLocalPuckImpactSounds": true
+  },
+  "StatsMod": {
+    "ReplyToStatsHandshake": true,
+    "TrackHumanStatsOnly": true,
+    "SkipEmptyStatsBroadcasts": true,
+    "HandleUnmappedStatsDisconnects": true,
+    "SkipGoalieStatBatches": true,
+    "CacheStatsIdentityStrings": true,
+    "CacheStatsServerCheck": true,
+    "SkipDisabledStatsLogFormatting": true,
+    "RemoveServerBoxscoreHotkey": true,
+    "ScheduleStatsMaintenance": true
+  },
+  "Doma": {
+    "ReuseGoalieOnSideSwitch": true,
+    "RecogniseReplayGoalies": true,
+    "ScheduleSingleGoalieOncePerStep": true,
+    "FixPracticeLifecycleEvents": true,
+    "FixPracticePuckPhysics": true
+  },
+  "Replay": {
+    "GroupReplayLifecycleLogs": true,
+    "SkipDiscardedRecordingSetup": true,
+    "AvoidReplayLookupAllocation": true,
+    "GuardKinematicPuckVelocities": true,
+    "ImmediateLocalLookAngleRpcs": true,
+    "SuspendServerCameraUpdates": true
+  },
+  "ReplayMod": {
+    "BackgroundReplayChunkWrites": true,
+    "SinglePassReplayCompression": true,
+    "ReuseReplayLifecycleSets": true,
+    "ReuseReplayTransformBuffers": true,
+    "IncrementalReplayRecoveryCounts": true,
+    "FixReplayChatManager": true
+  },
+  "CompetitiveAdjustments": {
+    "FastUnwrappedSnapshotStamps": true,
+    "ReuseStableWrapArming": true,
+    "SkipIdleSlideAndStanceCallbacks": true,
+    "StreamlineContactModification": true,
+    "ResolveDashActionPlayers": true,
+    "SkipIdleStickReach": true,
+    "StreamlineHighSticking": true,
+    "SkipIdleDiveAutoClear": true,
+    "DirectPhysicsConfigReads": true,
+    "SkipIdleWrapSendCallbacks": true,
+    "SkipIdleSprintStamina": true,
+    "SkipRestoredPuckCallbacks": true,
+    "SkipDisabledPuckDrag": true,
+    "SkipDisabledStickCollisions": true,
+    "ReuseSnapshotWrapDecision": true,
+    "SkipIdleLegPadUpdates": true,
+    "ReuseEffectiveConfigRoot": true,
+    "ReusePuckDragConfig": true,
+    "ReuseMovementScalingConfig": true,
+    "ReuseStickOutputConfig": true,
+    "SkipDuplicatePhasePuckPhysics": true,
+    "LimitPuckSpawnConfigSync": true,
+    "SkipDisabledShotSampling": true,
+    "SkipSlideInfluenceDiagnostics": true,
+    "QuietWrappedPositionAnnouncements": true,
+    "CombineLivePuckScalePasses": true,
+    "CheckSerializedConfigKeys": true,
+    "ResolveGoalPostColliders": true,
+    "SkipUnpositionedAIGoalieMovement": true,
+    "ScheduleGoalNetRefresh": true,
+    "ScheduleServerBridgeMaintenance": true,
+    "CacheBoardBounceFields": true
+  },
+  "Ruleset": {
+    "SkipEmptyRulesetBroadcasts": true,
+    "GuardOwnGoalAttribution": true,
+    "SkipUnpositionedFaceoffWork": true,
+    "ReuseUpdateCollections": true,
+    "ScheduleOutOfBoundsRecovery": true,
+    "ScheduleMatchScans": true
+  },
+  "MaxPractice": {
+    "SkipDisabledRinkSheetWork": true,
+    "GuardReplayStickPhysics": true,
+    "QuietPracticeReports": true,
+    "RepairTrafficPuckLookup": true,
+    "DeferPuckMeshFilterLookup": true,
+    "CleanUpOnWarmupExit": true,
+    "SuppressGoalieConnectionChat": true,
+    "SkipGoaliePracticeBroadcasts": true,
+    "KeepBothAutoGoaliesInWarmup": true,
+    "ScheduleGoalDetectorMaintenance": true,
+    "CachePlayerFiltering": true,
+    "SchedulePracticeMaintenance": true,
+    "SuppressUnverifiedVersionWarnings": true,
+    "Goalies": {
+      "ManageGoalieSelection": true,
+      "EnableGoaliesOnStartup": true,
+      "ImmediateLocalGoalieLookRpcs": true
+    }
+  }
+}

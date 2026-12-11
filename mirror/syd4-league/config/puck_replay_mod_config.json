@@ -1,0 +1,15 @@
+{
+  "configVersion": 4,
+  "recordingRate": 30,
+  "storageLimitMb": 10240,
+  "votesToStartRecording": 2,
+  "announceRecordingStatus": true,
+  "startRecordingOnGameStart": {
+    "enabled": true,
+    "minimumPlayersRequired": 1
+  },
+  "endRecordingOnGameEnd": {
+    "enabled": true,
+    "minimumReplayTimeSeconds": 30
+  }
+}

@@ -15,3 +15,12 @@ mirror/**/CompetitiveAdjustments*.json
 mirror/**/config/doma_stats/
 # Server join password on League 1, League 2, Pugs 1 and Pugs 2
 mirror/**/server_config.json
+# Player Steam IDs (Pugs 2 skill tree profiles)
+mirror/**/OPLSkillTrees_profiles.txt
+# Binaries (plugin/Workshop DLLs, archives) don't belong in the mirror
+mirror/**/*.dll
+mirror/**/*.tar.gz
+mirror/**/steamapps/
+mirror/**/Plugins/
+# Server IPs (banner config lists every server's endpoint; public repo)
+mirror/**/OPLServerBanners/serverconfig.json

@@ -1,140 +1,108 @@
 # Per-server config differences to preserve
 
-Re-verified 2026-12-02 ~17:30 AEDT, after all 7 servers were on the new plugin DLLs. These differences are
+Re-verified 2026-12-11 on the 4 running servers, after the game update to **Puck B1572.4**. These differences are
 **intentional**. A deploy must change only the keys it means to change (patch per key). Never copy one server's file
 onto another.
 
-## Server names
+## Servers
 
 The in-game name and port come from each server's `/server_config.json`. The alias is what the scripts take as `-Server`.
 
 | Name | Script alias | Role | Panel name | In-game name | Port |
 |---|---|---|---|---|---|
 | **League 1** | `syd4-league` | league | OPL \| Sydney 4 \| League Server | OPL \| League \| Sydney 360Hz | 20006 |
-| **League 2** | `syd3-league2` | league | OPL \| Sydney 3 \| League 2 | OPL \| League 2 \| Sydney 360Hz | 20002 |
 | **Pugs 1** | `syd2-pugs` | pugs | OPL \| Sydney 2 \| Pugs | OPL \| PUGS \| Sydney 360Hz | 20004 |
-| **Pugs 2** | `syd2-pugs2` | pugs | OPL \| Sydney 2 \| Pugs 2 | OPL \| PUGS 2 \| Sydney 360Hz | 20001 |
 | **Public 1** | `syd1-public` | public | OPL \| Sydney 1 \| Public | OPL \| Public 1 \| Sydney 360Hz | 20000 |
-| **Public Brisbane** | `bne2-public` | public | OPL \| Brisbane 2 \| Public | OPL \| Public \| Brisbane 360Hz | 27002 |
-| **RGM** | `sydx-public2` | public | OPL \| Sydney X \| Public 2 | OPL \| RGM \| Sydney 360Hz | 20003 |
+| **Pugs 2** (test) | `syd2-pugs2` | test | OPL \| Sydney 2 \| Pugs 2 | OPL \| Testing/Dev Server \| Sydney 360Hz | 20001 |
 
-**RGM and Pugs 2 are test servers. Leave them out of rollouts and fixes** (user, 2026-12-02); only touch them when the
-user names them. RGM's panel name is still "Public 2", and its alias is `sydx-public2` with role `public`, so
-`-Server public` includes it. Pugs 2 has role `pugs`, so `-Server pugs` includes it too.
+**Pugs 2 is a test server. Leave it out of rollouts and fixes** unless the user names it. Its role is `test` (since
+2026-12-11), so `-Server pugs` no longer includes it; `-Server all` still does.
 
-## Layout note
+### Offline, not in `servers.json` (since 2026-12-11)
 
-The current plugin versions keep their configs in per-plugin subfolders and migrate old root files there on start:
-`/config/OPLCompModsPatch/`, `/config/OPLServerOptimiser/`, `/config/ShootingDrill/`, `/config/OPLCelebrationStamina/`,
-`/config/SmartAIGoalies/`, each with a `Backups/` folder. Retired configs (shootout, Goalie Bottles, Sprint Acceleration
-Fix, and on Pugs 1 and Pugs 2 the replay mod) live in `/config/Archived Configs/`. Don't edit files in `Backups/` or
-`Archived Configs/`.
+Still on the panel but stopped. Their `mirror\` folders are kept as an archive of their last state, not a live copy.
+To bring one back, add its entry to `servers.json` again (identifiers below) and `pull` before touching it.
 
-## Identical on all 7 (safe to push one version everywhere)
+| Name | Alias | Panel name | Identifier | Port |
+|---|---|---|---|---|
+| League 2 | `syd3-league2` | OPL \| Sydney 3 \| League 2 | `de77937b` | 20002 |
+| Public Brisbane | `bne2-public` | OPL \| Brisbane 2 \| Public | `28fadb12` | 27002 |
+| RGM (test) | `sydx-public2` | OPL \| Sydney X \| Public 2 | `5324df51` | 20003 |
 
-`/start_server.sh`, `/public_game_mode_config.json`, `/config/PakSkatingConfig.json`, `/config/muteconfig.json`,
-`/config/OPLCompModsPatch/OPLCompModsPatch.json`, `/config/OPLServerOptimiser/OPLServerOptimiser.json`,
-`/config/OPLCelebrationStamina/OPLCelebrationStamina.json`, `/config/OPLServerBanners/SettingsPresets.json`.
+## Identical on all 4
 
-Plugin DLLs are the same build on all 7, with these exceptions:
-- RGM: `OPLCelebrationStamina.dll.disabled` (disabled; enabled everywhere else). Intentional: RGM is a test server.
-- Pugs 2: `SmartAIGoalies` plugin (only server that has it).
+`/public_game_mode_config.json`, `/config/PakSkatingConfig.json`, `/config/muteconfig.json`,
+`/config/OPLServerBanners/SettingsPresets.json`.
+
+Identical on the 3 non-test servers (Pugs 2 differs, it hasn't restarted since 2026-12-09):
+`/config/OPLSkating.json`, `/config/OPLServerBanners/serverconfig.json`, `/MessageBoard/board.json`.
+
+## Plugins (`/Plugins/`)
+
+The old OPL plugin DLLs (OPLCompModsPatch, OPLServerOptimiser, OPLCelebrationStamina, ShootingDrill, ServerProfiler,
+DomaGoaliePracTough) were packed into `.tar.gz` archives on 2026-12-08..10 on League 1, Pugs 1 and Public 1. Their
+`/config/<Plugin>/` folders are still on disk but nothing reads them.
+
+| | League 1 | Pugs 1 | Public 1 | Pugs 2 |
+|---|---|---|---|---|
+| SingleGoalieDoma | ✅ (`/Plugins/SingleGoalie/`) | **empty folder, not loaded** | ✅ | – |
+| Old OPL plugins | archived | archived | archived | ✅ still loaded |
+| SmartAIGoalies | – | – | – | ✅ |
 
 ## Server identity: `/server_config.json`
 
-`name` and `port` are in the table above. `password` is set on League 1, League 2, Pugs 1 and Pugs 2 (Pugs 2 has a
-different one) and empty on Public 1, Public Brisbane and RGM. All other fields except the mod list are the same on all 7.
+`password` is set on League 1, Pugs 1 and Pugs 2 and empty on Public 1. Mod list (Workshop IDs):
 
-Mod list (Workshop IDs) is per server:
+| Mod ID | Mod | League 1 | Pugs 1 | Public 1 | Pugs 2 |
+|---|---|---|---|---|---|
+| 3571959574 | DomaStatsBranch | on, client-req | on, client-req | off | off |
+| 3683931648 | DomaWaterBottle | off (listed twice) | off (listed twice) | on, client-req | listed twice: off, then on ¹ |
+| 3670938826 | CompetitiveSkating (replaced by OPLSkating) | off | off | – | – |
+| 3726818657 | PuckReplayMod | off | off | off | – |
+| 3630067097 | ShootoutMod | off | off | off | off |
+| 3823202581, 3826793499 | OPLSkillTrees, OPLGamemodes | – | – | – | off |
 
-| Mod ID | League 1 | League 2 | Pugs 1 | Pugs 2 | Public 1 | Public Brisbane | RGM |
-|---|---|---|---|---|---|---|---|
-| 3571959574 | on, client-req | on, client-req | on, client-req | on, client-req | off | off | off |
-| 3726818657 | on | on | off | – | – | – | – |
-| 3630067097 | off | off | **on** | off | off | off | off |
-| 3826793499 (likely OPLGamemodes) | – | – | on | on | – | – | on |
-| 3823202581 | – | – | – | on | – | – | – |
-| 3827499220 | – | – | – | – | – | – | off |
-| 3683931648 | off | off | – | off | off | off | off |
-| 3501446576 | on | on | on | on | on | on | **off** |
-| 3721801263, 3608968085 | off | off | off | – | – | – | – |
+¹ Pugs 2 loads it. The duplicate entries are harmless on the others but untidy.
 
-## Competitive (League 1, League 2, Pugs 1) vs casual (Pugs 2, Public 1, Public Brisbane, RGM)
+The rest are **on** on all 4: 3501446576 ruleset, 3646785422 MaxPractice, 3689734278 CompetitiveAdjustments
+(client-req), 3645580203 MuteMod, 3726105987 OPLServerBanners (client-req), 3746424801 DomaSpeedometer,
+3852831074 OPLSkating (client-req).
 
-| Setting | League 1, League 2, Pugs 1 | Pugs 2, Public 1, Public Brisbane, RGM |
+## Competitive (League 1, Pugs 1) vs casual (Public 1, Pugs 2)
+
+| Setting | League 1, Pugs 1 | Public 1, Pugs 2 |
 |---|---|---|
 | `maxpractice.json` `GoalieAIPersistDuringGame` | false | true |
 | `maxpractice.json` `EnableGoalieVoting` | false | true |
 | `HardGoaliePractice.json` `SingleGoalieAutoSwitchAlwaysEnabled` | false | true |
+| `SingleGoalieDoma.json` `SingleGoalieAutoSwitchAlwaysEnabled` | false | true (Pugs 1, Pugs 2: no file) |
 
-## Private (leagues, pugs) vs open (Public 1, Public Brisbane, RGM)
+Pugs 2 also has its own `maxpractice.json` values (`RinkSheetNetsEatPucks: true`).
 
-| Setting | League 1, League 2, Pugs 1, Pugs 2 | Public 1, Public Brisbane, RGM |
-|---|---|---|
-| `ShootingDrill/ShootingDrillConfig.json` `Server.RequestCooldownSeconds` | 0.5 | 1.0 |
-| `ShootingDrill/ShootingDrillConfig.json` `Server.PlayerCountDisableThreshold` | 8 | 10 |
+## Ruleset: `oomtm450_ruleset_serverconfig.json`
 
-## RGM is the test server (custom game modes)
+Same on League 1, Public 1 and Pugs 2. Pugs 1: `PushGoalGraceMilliseconds` 250 (200 elsewhere).
 
-- `oomtm450_ruleset_serverconfig.json`: rules **on** (offside, icing, high-stick, goalie interference, all penalties,
-  `Faceoff.EnableViolations`, `LowerBarriers`). Off on every other server.
-- `CompetitiveAdjustments.json` `CompTweaks.FixedDeltaTime` = 0.008 (0.01 elsewhere). Survived the v19 upgrade.
-- Own configs: `OPLFights.json`, `OPLLARPExtensions.json`, `OPLNerdStats.json`, `OPLSkillTrees.json`.
-- `OPLGamemodes.json`: CTP and roguelite on, its own rarity values.
-- `OPLCelebrationStamina` plugin disabled (`.dll.disabled`).
+## Pugs 1
 
-## Pugs servers
-
-- **Pugs 1**: OPLGamemodes swaps the live `CompetitiveAdjustments.json` between `CompetitiveAdjustments.default.json`
-  and `CompetitiveAdjustments.tweaks.json` (they differ only in `EnablePuckThroughBodies`). Edit the
-  `.default`/`.tweaks` sources as well as the live file, or the swap overwrites the change.
-- **Pugs 1**: only server with a live `shootout_config.json` (newer format with vote fields). Archived everywhere else.
-- **Pugs 1**: `doma_stats/serverconfig.json` has a `RemoteUploadAuthToken` set and `LogInfo: false`.
-  **The token is a secret: never pull this file into `mirror\` unredacted or commit it.**
-- **Pugs 2**: `CompTweaks.EnablePuckThroughBodies: true`, `maxpractice.json` `RinkSheetNetsEatPucks: true`,
-  `SmartAIGoalies` plugin and config.
-- Pugs 1 and Pugs 2 each have their own `OPLGamemodes.json` values (roguelite/tweaks on or off, vote length, rarity
-  chances). Pugs 2 has its own `OPLSkillTrees.json`.
-
-## Leagues
-
-- `puck_replay_mod_config.json` is live only on League 1 and League 2 (archived on Pugs 1 and Pugs 2).
-
-## `doma_stats/serverconfig.json`
-
-- Public 1, Public Brisbane and RGM are on an older, shorter version of this file (no
-  `WriteNetworkPerformanceJson`/`RemoteUploadGameType`, shorter `PostNameFilters`). Unchanged since September; probably
-  drift, not intent.
+- OPLGamemodes swaps the live `CompetitiveAdjustments.json` between `CompetitiveAdjustments.default.json` and
+  `CompetitiveAdjustments.tweaks.json`. Edit the `.default`/`.tweaks` sources as well as the live file. Note: the
+  sources are still `ConfigVersion` 18 while the live file is 34, and OPLGamemodes itself is not in the mod list any
+  more, so the swap may no longer happen. Unverified.
+- `doma_stats/serverconfig.json` has a `RemoteUploadAuthToken`. **Secret: never commit it** (gitignored).
 
 ## Settings that are the same everywhere by decision
 
-All decided 2026-12-02. These apply to the 5 non-test servers; RGM and Pugs 2 are excluded.
+Decided 2026-12-02; apply to the non-test servers. Checked 2026-12-11 on League 1, Pugs 1 and Public 1, after the
+CompetitiveAdjustments config upgrade to v34:
 
-| Setting | Must be |
-|---|---|
-| `CompetitiveAdjustments.json` `Dashfall.EnableTwistWhileSliding` | false |
-| `CompetitiveAdjustments.json` `CompAdjust.StickSpinFatigueEnabled` | false |
-| `doma_stats/serverconfig.json` `WriteNetworkPerformanceJson` | false |
-
-Uploaded 2026-12-02 19:52 to League 1, League 2, Pugs 1 (live, `.default`, `.tweaks`), Public 1 and Public Brisbane.
-In effect on all 5: League 2 restarted 2026-12-02 22:27, the other 4 on 2026-12-03 09:40, all with clean plugin loads.
-
-`WriteNetworkPerformanceJson` is absent from the older `doma_stats` file on Public 1 and Public Brisbane. Whether a
-missing key means off isn't verified; check their logs or add the key as `false`.
-
-## Not yet confirmed as intentional
-
-Nothing open as of 2026-12-02.
-
-## Resolved since the first snapshot
-
-- `CompetitiveAdjustments.json` v18 on RGM and Public Brisbane: both are now v19.
-- `OPLCompModsPatch.json` `AirCapApplication` (true on Public Brisbane only): the migrated config no longer has this key
-  and the file is identical on all 7.
-- Leftover `*_upgrade.json`, `*.previous` and `CompetitiveAdjustments copy.json` files on Public 1, Public Brisbane and
-  RGM: gone (moved to `Backups/` or removed).
+| Setting | Must be | 2026-12-11 |
+|---|---|---|
+| `CompetitiveAdjustments.json` `Dashfall.EnableTwistWhileSliding` | false | false on all 3 |
+| `CompetitiveAdjustments.json` `CompAdjust.StickSpinFatigueEnabled` | false | false on all 3 |
+| `doma_stats/serverconfig.json` `WriteNetworkPerformanceJson` | false | false on League 1, Pugs 1; **true on Public 1** (DomaStats is off there, so no effect) |
 
 ## Not differences
 
-- `/server_configuration.json`: empty on League 1, League 2 and Public Brisbane; unused.
-- `server_config (Temp).json` (Pugs 2): old copy.
+- `CompetitiveAdjustments_<date>_upgrade.json`: copies the mod leaves when it upgrades its config. Don't push to them.
+- `/config/Archived Configs/`, `/config/*/Backups/`: not live.

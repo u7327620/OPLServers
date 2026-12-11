@@ -1,0 +1,26 @@
+{
+  "forwardsSprintAcceleration": 4.75,
+  "forwardsSprintOverspeedAcceleration": 1,
+  "backwardsSprintAcceleration": 2,
+  "backwardsSprintOverspeedAcceleration": 1,
+  "maxForwardsSprintSpeed": 8.75,
+  "maxBackwardsSprintSpeed": 8.75,
+  "standstillForwardsAcceleration": 8.0,
+  "standstillBackwardsAcceleration": 0,
+  "standstillNonSprintAcceleration": 0,
+  "burstThresholdFwd": 5.5,
+  "burstThresholdBack": 3.5,
+  "goalie": {
+    "forwardsSprintAcceleration": 5.46,
+    "forwardsSprintOverspeedAcceleration": 1.15,
+    "backwardsSprintAcceleration": 2.30,
+    "backwardsSprintOverspeedAcceleration": 1.15,
+    "maxForwardsSprintSpeed": 10.06,
+    "maxBackwardsSprintSpeed": 10.06,
+    "standstillForwardsAcceleration": 6.90,
+    "standstillBackwardsAcceleration": 2.30,
+    "standstillNonSprintAcceleration": 2.30,
+    "burstThresholdFwd": 4.60,
+    "burstThresholdBack": 3.45
+  }
+}

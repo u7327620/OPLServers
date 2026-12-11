@@ -1,0 +1,9 @@
+{
+  "CollisionsWithGameplayPuck?": false,
+  "CollisionsWithGameplaySticks?": false,
+  "CollisionsWithSkaterBodies?": false,
+  "BottlePopModel": "arcade",
+  "WarmupBottleRespawn?": true,
+  "WarmupBottleRespawnTime": 20.0,
+  "TighterNets?": true
+}

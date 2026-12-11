@@ -1,22 +1,10 @@
 ﻿{
     "servers":  [
                     {
-                        "alias":  "bne2-public",
-                        "name":  "OPL | Brisbane 2 | Public",
-                        "role":  "public",
-                        "identifier":  "28fadb12"
-                    },
-                    {
                         "alias":  "syd1-public",
                         "name":  "OPL | Sydney 1 | Public",
                         "role":  "public",
                         "identifier":  "f20941e4"
-                    },
-                    {
-                        "alias":  "sydx-public2",
-                        "name":  "OPL | Sydney X | Public 2",
-                        "role":  "public",
-                        "identifier":  "5324df51"
                     },
                     {
                         "alias":  "syd2-pugs",
@@ -27,7 +15,7 @@
                     {
                         "alias":  "syd2-pugs2",
                         "name":  "OPL | Sydney 2 | Pugs 2",
-                        "role":  "pugs",
+                        "role":  "test",
                         "identifier":  "b422c7a2"
                     },
                     {
@@ -35,12 +23,6 @@
                         "name":  "OPL | Sydney 4 | League Server",
                         "role":  "league",
                         "identifier":  "4467c072"
-                    },
-                    {
-                        "alias":  "syd3-league2",
-                        "name":  "OPL | Sydney 3 | League 2",
-                        "role":  "league",
-                        "identifier":  "de77937b"
                     }
                 ]
 }
