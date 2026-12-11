@@ -11,6 +11,7 @@ The in-game name and port come from each server's `/server_config.json`. The ali
 | Name | Script alias | Role | Panel name | In-game name | Port |
 |---|---|---|---|---|---|
 | **League 1** | `syd4-league` | league | OPL \| Sydney 4 \| League Server | OPL \| League \| Sydney 360Hz | 20006 |
+| **League 2** | `syd3-league2` | league | OPL \| Sydney 3 \| League 2 | OPL \| League 2 \| Sydney 360Hz | 20002 |
 | **Pugs 1** | `syd2-pugs` | pugs | OPL \| Sydney 2 \| Pugs | OPL \| PUGS \| Sydney 360Hz | 20004 |
 | **Public 1** | `syd1-public` | public | OPL \| Sydney 1 \| Public | OPL \| Public 1 \| Sydney 360Hz | 20000 |
 | **Pugs 2** (test) | `syd2-pugs2` | test | OPL \| Sydney 2 \| Pugs 2 | OPL \| Testing/Dev Server \| Sydney 360Hz | 20001 |
@@ -20,14 +21,13 @@ The in-game name and port come from each server's `/server_config.json`. The ali
 
 ### Offline (since 2026-12-07)
 
-Still on the panel but stopped, on old game build B1235. League 2 and Public Brisbane are back in `servers.json` since
-2026-12-12 to be updated. RGM is not: add its entry (identifier below) and `pull` before touching it.
+Still on the panel but stopped, on old game build B1235. Public Brisbane is back in `servers.json` since 2026-12-12 to be
+updated. RGM is not: add its entry (identifier below) and `pull` before touching it.
 
 Public Brisbane is on a much smaller host plan than the rest: 700 MiB disk and 700 MiB memory (Sydney: about 10000 / 2000).
 
 | Name | Alias | Panel name | Identifier | Port |
 |---|---|---|---|---|
-| League 2 | `syd3-league2` | OPL \| Sydney 3 \| League 2 | `de77937b` | 20002 |
 | Public Brisbane | `bne2-public` | OPL \| Brisbane 2 \| Public | `28fadb12` | 27002 |
 | RGM (test) | `sydx-public2` | OPL \| Sydney X \| Public 2 | `5324df51` | 20003 |
 
@@ -35,7 +35,10 @@ Public Brisbane is on a much smaller host plan than the rest: 700 MiB disk and 7
 
 Decided by the user 2026-12-12: League and League 2 have the **same settings except `name` and `port`** in
 `/server_config.json`. Any settings change to one goes to the other too. This overrides "never copy one server's file
-onto another" for this pair. Per-server data stays separate: `doma_stats/domastats_*.json`, `BlockCounter.json`, `/stats/`.
+onto another" for this pair. Done and checked on 2026-12-12, after League 2's first start on B1572.4. The tables below
+don't list League 2; read its values from the League column. One open difference: League has an admin that League 2
+doesn't (in `/admin_steam_ids.json`). OPL Stats adds another `post`/`crossbar` pair to `PostNameFilters` in
+`doma_stats/serverconfig.json` on every start, so that list differs harmlessly. Per-server data stays separate: `doma_stats/domastats_*.json`, `BlockCounter.json`, `/stats/`.
 
 ## Identical on all 4
 

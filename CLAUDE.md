@@ -39,9 +39,11 @@ for script calls. If a live `name` has changed, use the new one and update this 
 `-Server` accepts an alias, a role (`public`, `pugs`, `league`, `test`), `all`, or a comma list (`syd1-public,syd2-pugs`).
 
 Running: League 1 `syd4-league`, Pugs 1 `syd2-pugs`, Public 1 `syd1-public` and the test server Pugs 2 `syd2-pugs2`
-(role `test`; `all` includes it). Offline since 2026-12-07 on the old build: League 2 `syd3-league2` and Public Brisbane
-`bne2-public` (back in `servers.json` since 2026-12-12 to be updated, so roles and `all` include them), and RGM, which is
-not in `servers.json`; see `docs/server-differences.md`.
+(role `test`; `all` includes it), and League 2 `syd3-league2` (updated and started 2026-12-12). Offline since 2026-12-07
+on the old build: Public Brisbane `bne2-public` (in `servers.json`, so `public` and `all` include it; its 700 MiB memory
+and disk limits are probably too small for B1572) and RGM, which is not in `servers.json`. See `docs/server-differences.md`.
+
+Starting a server updates the game itself (`AUTO_UPDATE=1`); there is no way back to the old build from here.
 
 | Script | Changes server? | Use |
 |---|---|---|
