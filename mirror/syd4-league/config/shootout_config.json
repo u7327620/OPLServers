@@ -8,7 +8,7 @@
   "StartGraceSeconds": 9.0,
   "ResumeSecondsAfterSO": 10.0,
   "MinMovingSpeed": 0.25,
-  "AutoStartAfterOtPeriods": 2,
+  "AutoStartAfterOtPeriods": 3,
   "InfiniteShootout": false,
   "AutoVoteAfterOT": false,
   "AutoVoteInitialThreshold": 0.66,

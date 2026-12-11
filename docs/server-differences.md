@@ -31,6 +31,12 @@ Public Brisbane is on a much smaller host plan than the rest: 700 MiB disk and 7
 | Public Brisbane | `bne2-public` | OPL \| Brisbane 2 \| Public | `28fadb12` | 27002 |
 | RGM (test) | `sydx-public2` | OPL \| Sydney X \| Public 2 | `5324df51` | 20003 |
 
+## League and League 2 must match
+
+Decided by the user 2026-12-12: League and League 2 have the **same settings except `name` and `port`** in
+`/server_config.json`. Any settings change to one goes to the other too. This overrides "never copy one server's file
+onto another" for this pair. Per-server data stays separate: `doma_stats/domastats_*.json`, `BlockCounter.json`, `/stats/`.
+
 ## Identical on all 4
 
 `/public_game_mode_config.json`, `/config/PakSkatingConfig.json`, `/config/muteconfig.json`,
