@@ -62,7 +62,9 @@
     "StaminaDrainDivisionAmountPenaltyDelta": 0.5,
     "StaminaDrainDivisionAmountGoalie": 2.0,
     "StaminaDrainDivisionAmountPenaltyDeltaGoalie": 1.0,
-    "StaminaDrainDivisionAmountPenaltyTime": 21
+    "StaminaDrainDivisionAmountPenaltyTime": 21,
+    "GoalieOutOfCreaseCancelsIcing": false,
+    "SkaterBehindHashmarksCancelsIcing": false
   },
   "HighStick": {
     "BlueTeam": false,
@@ -72,12 +74,14 @@
     "MaxMilliseconds": 8000,
     "Delta": 20.0,
     "HandPassBlueTeam": true,
-    "HandPassRedTeam": true
+    "HandPassRedTeam": true,
+    "HandPassWhileJumpingOnly": true
   },
   "GInt": {
     "BlueTeam": false,
     "RedTeam": false,
     "PushNoGoalMilliseconds": 3400,
+    "PushGoalGraceMilliseconds": 200,
     "CollisionForceThreshold": 0.968,
     "CollisionTimeThreshold": 400,
     "GoalieRadius": 0.83
@@ -114,6 +118,16 @@
     "ChargingSpeedThreshold": 8.69,
     "ChargingLastSprintTimeThreshold": 500,
     "ChargingMinimumTotalSprintTime": 1400,
+    "Slashing": false,
+    "SlashingTime": 45000,
+    "SlashingAxeForceThreshold": 5.4,
+    "SlashingForceThreshold": 4.4,
+    "SlashingFaceoffProtectionMilliseconds": 1250,
+    "HighStick": false,
+    "HighStickTime": 45000,
+    "HighStickForceThreshold": 10.0,
+    "Hooking": false,
+    "HookingTime": 45000,
     "UseDefaultNumericValues": true
   },
   "MaxTippedMilliseconds": 34,
