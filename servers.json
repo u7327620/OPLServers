@@ -23,6 +23,18 @@
                         "name":  "OPL | Sydney 4 | League Server",
                         "role":  "league",
                         "identifier":  "4467c072"
+                    },
+                    {
+                        "alias":  "bne2-public",
+                        "name":  "OPL | Brisbane 2 | Public",
+                        "role":  "public",
+                        "identifier":  "28fadb12"
+                    },
+                    {
+                        "alias":  "syd3-league2",
+                        "name":  "OPL | Sydney 3 | League 2",
+                        "role":  "league",
+                        "identifier":  "de77937b"
                     }
                 ]
 }

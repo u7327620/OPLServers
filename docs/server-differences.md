@@ -18,10 +18,12 @@ The in-game name and port come from each server's `/server_config.json`. The ali
 **Pugs 2 is a test server. Leave it out of rollouts and fixes** unless the user names it. Its role is `test` (since
 2026-12-11), so `-Server pugs` no longer includes it; `-Server all` still does.
 
-### Offline, not in `servers.json` (since 2026-12-11)
+### Offline (since 2026-12-07)
 
-Still on the panel but stopped. Their `mirror\` folders are kept as an archive of their last state, not a live copy.
-To bring one back, add its entry to `servers.json` again (identifiers below) and `pull` before touching it.
+Still on the panel but stopped, on old game build B1235. League 2 and Public Brisbane are back in `servers.json` since
+2026-12-12 to be updated. RGM is not: add its entry (identifier below) and `pull` before touching it.
+
+Public Brisbane is on a much smaller host plan than the rest: 700 MiB disk and 700 MiB memory (Sydney: about 10000 / 2000).
 
 | Name | Alias | Panel name | Identifier | Port |
 |---|---|---|---|---|

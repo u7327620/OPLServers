@@ -81,6 +81,19 @@ function Get-RemoteListing($Id, [string]$Dir) {
     return @($r.data | ForEach-Object { $_.attributes })
 }
 
+# Checks by walking the listings from /: the panel answers 500, not 404, for missing paths.
+function Test-RemoteFile($Id, [string]$Remote) {
+    $parts = @($Remote.Trim('/') -split '/')
+    $dir = '/'
+    for ($i = 0; $i -lt $parts.Count; $i++) {
+        $last = $i -eq $parts.Count - 1
+        $hit = @(Get-RemoteListing $Id $dir | Where-Object { $_.name -ceq $parts[$i] -and [bool]$_.is_file -eq $last })
+        if (-not $hit.Count) { return $false }
+        $dir = $dir.TrimEnd('/') + '/' + $parts[$i]
+    }
+    return $true
+}
+
 # Returns $true if downloaded, $false if the remote file does not exist.
 function Get-RemoteFile($Id, [string]$Remote, [string]$OutFile) {
     try {
@@ -90,7 +103,14 @@ function Get-RemoteFile($Id, [string]$Remote, [string]$OutFile) {
         throw
     }
     New-Item -ItemType Directory -Force (Split-Path -Parent $OutFile) | Out-Null
-    Invoke-WebRequest -Uri $r.attributes.url -OutFile $OutFile -UseBasicParsing
+    try {
+        Invoke-WebRequest -Uri $r.attributes.url -OutFile $OutFile -UseBasicParsing
+    } catch {
+        # Keep the signed URL out of the error; only a file confirmed absent counts as "does not exist".
+        $msg = $_.Exception.Message
+        if (-not (Test-RemoteFile $Id $Remote)) { return $false }
+        throw "Download of $Remote failed: $msg"
+    }
     return $true
 }
 
