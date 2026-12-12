@@ -18,7 +18,7 @@ Times are Sydney time (AEDT). All five Sydney servers are running on Puck B1572.
 | **League 2** | Updated to B1572.4 and brought back online; settings, mods and admins matched to League; fixed goalie plugin | 11:28 |
 | **Public 1** | Fixed goalie plugin | 11:41 |
 | **PUGS** | Restarted to load the latest MaxPractice update; no settings changed | about 10:50 |
-| **Testing/Dev Server** | Fixed goalie plugin, 7 settings aligned with the other servers, one admin added | 11:21 |
+| **Testing/Dev Server** | Fixed goalie plugin, 7 settings aligned with the other servers, one admin added, goalie practice mode on trial | 12:13 |
 
 League, Public 1 and the Testing/Dev Server also got the MaxPractice update at about 10:50.
 
@@ -42,6 +42,18 @@ didn't swap sides while an AI goalie was on the ice.
   refills straight away instead of after up to 5 seconds.
 - During the pre-game countdown, AI goalies come back at the faceoff, when the players spawn.
 - A goalie keeps their stamina when they're swapped.
+
+## Goalie practice mode (Testing/Dev Server only)
+
+The old plugin's hard goalie practice, ported to B1572 and added to the goalie plugin. It's on trial, not on the other servers.
+
+- In warmup, a goalie types `/goaliepractice` or `/gp` to start or stop. Pucks are passed and shot at their net after a
+  3-second countdown, with unlimited stamina and a save count.
+- Press F6 to change shots, passes, speed and timing (the menu is part of OPL Companion).
+- It stops when the goalie leaves goal or disconnects, or when the match starts.
+- Settings are in `/config/HardGoaliePractice.json`, the same file as before.
+- First test, one player for 20 seconds: four pucks fired, all cleared, no errors, and the AI goalie came back at once
+  when the player left. Not tested in game yet: the F6 menu, stopping with `/gp`, and longer sessions.
 
 ## League 2
 
@@ -67,6 +79,7 @@ Changed to match League, PUGS and Public 1:
 
 - **Goalie plugin:** tested by one player on the Testing/Dev Server. Check Public 1's log after a few real matches,
   especially with two human goalies.
+- **Goalie practice:** finish testing it, then decide whether the other servers get it.
 - **Public (Brisbane):** still offline. Its 700 MiB memory and disk limits are probably too small for the new version, so
   the host needs to raise them first.
 - **RGM:** still offline, waiting for an OPLGamemodes version that supports B1572.
