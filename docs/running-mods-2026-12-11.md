@@ -45,7 +45,7 @@ logs a harmless `has no B1572 directory, loading ... instead` warning when the f
 
 | Plugin | League 1 | Pugs 1 | Public 1 | Pugs 2 |
 |---|---|---|---|---|
-| SingleGoalieDoma | ✅ | ❌ folder empty | ✅ | |
+| SingleGoalieDoma | ✅ | ❌ folder empty | ✅ | ✅ fixed build, since 2026-12-12 |
 | DomaGoaliePracTough, OPLCelebrationStamina, OPLCompModsPatch, OPLServerOptimiser, ServerProfiler, ShootingDrill, SmartAIGoalies | archived (`Old Plugins Compiled.tar.gz`) | archived (`EthOldPlugins.tar.gz`) | archived (`ETH Old Optimisation Mods + ShootingDrill.tar.gz`) | `.dll.disabled`, not loaded |
 
 On League 1 the loader also treats `/Plugins/Old Plugins/` (holding only the archive) as a plugin; harmless.
