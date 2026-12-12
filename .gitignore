@@ -24,3 +24,10 @@ mirror/**/steamapps/
 mirror/**/Plugins/
 # Server IPs (banner config lists every server's endpoint; public repo)
 mirror/**/OPLServerBanners/serverconfig.json
+
+# Match analysis output and downloaded match data (player names, Steam IDs; public repo)
+match-reports/
+*.puckreplay
+mirror/**/stats/
+mirror/**/PuckReplayMod/
+__pycache__/

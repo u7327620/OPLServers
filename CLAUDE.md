@@ -73,6 +73,7 @@ Starting a server updates the game itself (`AUTO_UPDATE=1`); there is no way bac
   No server IPs/addresses in it (public repo, owner's preference). `servers.ps1` prints them but never saves them.
 - `api.env`: `API_KEY` and `PANEL_ADDRESS`. Secret and gitignored. **Never read, print or commit it, and never write
   the panel address into any tracked file.** The scripts load it.
+- `tools\match-analyzer\`: compares games from `.puckreplay` files (see its README). Reports go to `match-reports\` (gitignored).
 - `mirror\`: local copies of server files, committed to git for history and diffs. Always `pull` before editing,
   because the live file may have changed in the panel.
 
