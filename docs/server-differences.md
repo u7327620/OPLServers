@@ -44,8 +44,10 @@ don't list League 2; read its values from the League column. The admin lists mat
 `/public_game_mode_config.json`, `/config/PakSkatingConfig.json`, `/config/muteconfig.json`,
 `/config/OPLServerBanners/SettingsPresets.json`.
 
-Identical on the 3 non-test servers (Pugs 2 differs, it hasn't restarted since 2026-12-09):
-`/config/OPLSkating.json`, `/config/OPLServerBanners/serverconfig.json`, `/MessageBoard/board.json`.
+`/config/OPLSkating.json` and `/config/OPLServerBanners/serverconfig.json` too, since Pugs 2 was aligned on 2026-12-12
+(the user asked for it; it also got the shared `CompetitiveAdjustments.json` values).
+
+Identical on the non-test servers: `/MessageBoard/board.json` (Pugs 2 has an older one without the Season 5 page).
 
 ## Plugins (`/Plugins/`)
 
@@ -93,8 +95,6 @@ The rest are **on** on all 4: 3501446576 ruleset, 3646785422 MaxPractice, 368973
 | `maxpractice.json` `EnableGoalieVoting` | false | true |
 | `HardGoaliePractice.json` `SingleGoalieAutoSwitchAlwaysEnabled` | false | true |
 | `SingleGoalieDoma.json` `SingleGoalieAutoSwitchAlwaysEnabled` | false | true (Pugs 1: no file) |
-
-Pugs 2 also has its own `maxpractice.json` values (`RinkSheetNetsEatPucks: true`).
 
 ## Ruleset: `oomtm450_ruleset_serverconfig.json`
 

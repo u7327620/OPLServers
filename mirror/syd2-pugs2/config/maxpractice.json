@@ -7,7 +7,7 @@
     "RinkSheetGridSpacingX": 64.0,
     "RinkSheetGridSpacingZ": 128.0,
     "RinkSheetIdleTimeoutSeconds": 30.0,
-    "RinkSheetNetsEatPucks": true,
+    "RinkSheetNetsEatPucks": false,
     "RinkSheetFillLightGain": 1.0,
     "RinkSheetProxyLightmaps": "identity",
     "RinkSheetSceneryFollows": true,
