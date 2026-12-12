@@ -91,7 +91,7 @@ loaded where is in `docs/running-mods-2026-12-11.md`.
 
 Since the B1572 update almost everything runs as Workshop mods (OPLSkating, CompetitiveAdjustments, OPLServerBanners,
 ...). The old OPL plugin DLLs are archived as `.tar.gz` in `/Plugins/` on League 1, Pugs 1 and Public 1; only
-SingleGoalieDoma is a live plugin there (Pugs 1's folder is empty). On Pugs 2 they are all renamed `.dll.disabled`, and it runs a fixed SingleGoalieDoma build (League 1 and League 2 too). So
+SingleGoalieDoma is a live plugin there (Pugs 1's folder is empty). On Pugs 2 they are all renamed `.dll.disabled`, and it runs a fixed SingleGoalieDoma build (as do League 1, League 2 and Public 1). So
 no running server loads them, and their `/config/<Plugin>/` folders below are left on disk but unused.
 
 - `/server_config.json`: main server config (name, port, password, Workshop mod list). `/public_game_mode_config.json`

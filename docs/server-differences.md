@@ -61,9 +61,8 @@ DomaGoaliePracTough) were packed into `.tar.gz` archives on 2026-12-08..10 on Le
 | Old OPL plugins | archived | archived | archived | `.dll.disabled` since 2026-12-08 |
 | SmartAIGoalies | – | – | – | `.dll.disabled` |
 
-**SingleGoalieDoma builds:** Pugs 2 (since 2026-12-12 00:21 UTC), League 1 and League 2 (00:28 UTC) run a patched build
-(sha256 `0c86f0b8...`; it logs `AI goalie rules active, no delay`). Public 1 still runs the original 2.0.0 (`0a2de27a...`), which
-counts MaxPractice's AI goalies as real goalies, so a lone goalie doesn't switch sides while an AI goalie is on the ice.
+**SingleGoalieDoma builds:** since 2026-12-12 Pugs 2, League 1, League 2 and Public 1 all run the same patched build (sha256 `0c86f0b8...`;
+it logs `AI goalie rules active, no delay`). It replaced the original 2.0.0 (`0a2de27a...`), which counts MaxPractice's AI goalies as real goalies, so a lone goalie doesn't switch sides while an AI goalie is on the ice.
 
 Goalie rules decided by the user 2026-12-12 (during matches, with single goalie mode on): 1 human goalie = no AI goalies
 and the human swaps sides; 2 human goalies = no AI, no swapping; no human goalies = AI goalies (where they're enabled),
