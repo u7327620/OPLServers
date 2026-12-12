@@ -5,6 +5,8 @@ Times are Sydney time (AEDT). All five Sydney servers are running on Puck B1572.
 ## Short version for players
 
 - **League 2 is back online**, updated to the new version of Puck, with the same mods and settings as League.
+- **Goalie practice is back** on League, League 2 and Public 1. In warmup, take a goalie spot and type `/gp` to start or stop.
+  Press F6 for the settings.
 - **Goalie side swapping is fixed** on Public 1. If you're the only goalie, you now swap sides properly.
 - **AI goalies on Public 1 follow simple rules during a match:**
   - One or two human goalies: no AI goalies.
@@ -14,11 +16,11 @@ Times are Sydney time (AEDT). All five Sydney servers are running on Puck B1572.
 
 | Server | What changed | Last restart |
 |---|---|---|
-| **League** | Fixed goalie plugin | 11:28 |
-| **League 2** | Updated to B1572.4 and brought back online; settings, mods and admins matched to League; fixed goalie plugin | 11:28 |
-| **Public 1** | Fixed goalie plugin | 11:41 |
+| **League** | Fixed goalie plugin, goalie practice mode | 12:17 |
+| **League 2** | Updated to B1572.4 and brought back online; settings, mods and admins matched to League; fixed goalie plugin, goalie practice mode | 12:17 |
+| **Public 1** | Fixed goalie plugin, goalie practice mode | 12:17 |
 | **PUGS** | Restarted to load the latest MaxPractice update; no settings changed | about 10:50 |
-| **Testing/Dev Server** | Fixed goalie plugin, 7 settings aligned with the other servers, one admin added, goalie practice mode on trial | 12:13 |
+| **Testing/Dev Server** | Fixed goalie plugin, 7 settings aligned with the other servers, one admin added, goalie practice mode | 12:13 |
 
 League, Public 1 and the Testing/Dev Server also got the MaxPractice update at about 10:50.
 
@@ -43,9 +45,10 @@ didn't swap sides while an AI goalie was on the ice.
 - During the pre-game countdown, AI goalies come back at the faceoff, when the players spawn.
 - A goalie keeps their stamina when they're swapped.
 
-## Goalie practice mode (Testing/Dev Server only)
+## Goalie practice mode
 
-The old plugin's hard goalie practice, ported to B1572 and added to the goalie plugin. It's on trial, not on the other servers.
+The old plugin's hard goalie practice, ported to B1572 and added to the goalie plugin. It's on
+League, League 2, Public 1 and the Testing/Dev Server. PUGS doesn't run this plugin.
 
 - In warmup, a goalie types `/goaliepractice` or `/gp` to start or stop. Pucks are passed and shot at their net after a
   3-second countdown, with unlimited stamina and a save count.
@@ -79,7 +82,7 @@ Changed to match League, PUGS and Public 1:
 
 - **Goalie plugin:** tested by one player on the Testing/Dev Server. Check Public 1's log after a few real matches,
   especially with two human goalies.
-- **Goalie practice:** finish testing it, then decide whether the other servers get it.
+- **Goalie practice:** confirm the F6 menu, stopping with `/gp`, and longer sessions in game.
 - **Public (Brisbane):** still offline. Its 700 MiB memory and disk limits are probably too small for the new version, so
   the host needs to raise them first.
 - **RGM:** still offline, waiting for an OPLGamemodes version that supports B1572.
