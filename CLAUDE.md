@@ -16,6 +16,11 @@ uploading, overwriting, deleting or renaming files, sending power signals (resta
 - If you're unsure whether something changes the server, treat it as a change and ask.
 - The league servers (`syd4-league`, `syd3-league2`) may have matches running. Always mention this when asking to restart them.
 
+**Exception: Testing/Dev Server (`syd2-pugs2`) only** (user's decision, 2026-12-12). If the change is implicit in the
+user's request, that request is the approval: do it without asking again, then report what changed. If the request
+doesn't imply it (an extra file, a restart or deletion they wouldn't expect), still ask. Still dry-run first, and never
+put another server in the same `-Apply` command. Every other server keeps the full rule above.
+
 The change scripts are also dry-run by default and only act with `-Apply`. Project settings make Claude Code prompt
 before any `-Apply` command, as a second safeguard. That prompt does **not** replace asking in chat first.
 

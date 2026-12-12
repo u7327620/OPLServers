@@ -5,6 +5,9 @@ description: Restore a previous version of a config file or plugin DLL on OPL Pu
 
 # Roll back a server file
 
+On the Testing/Dev Server (`syd2-pugs2`) only, skip the ASK steps for anything implicit in the user's request (see
+CLAUDE.md Rule #1).
+
 1. Find backups: list `backups\<alias>\` (folders are `yyyyMMdd-HHmmss`, newest last). Each one mirrors the remote path
    of the file that was overwritten at that time. If there's no backup (the deploy added a new file), the fix
    is deleting or renaming that file. Tell the user, because the scripts don't delete; it needs their go-ahead and a manual API call.

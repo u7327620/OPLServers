@@ -9,6 +9,9 @@ A deployment is always: **pull → edit or stage → dry-run → ASK → push -A
 Never skip an ASK step (see CLAUDE.md Rule #1). If the user already said "deploy and restart" in this same request,
 still show the dry run and get a yes before the first `-Apply`.
 
+**Testing/Dev Server (`syd2-pugs2`) exception:** skip the ASK steps for anything implicit in the user's request, and
+ask only for what isn't (see CLAUDE.md Rule #1). Run it in its own `-Apply` command, separate from other servers.
+
 Read `docs/server-differences.md` first. It lists the per-server values that must survive every deploy.
 
 ## 1. Resolve targets
