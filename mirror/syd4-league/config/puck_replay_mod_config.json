@@ -1,7 +1,7 @@
 {
   "configVersion": 4,
   "recordingRate": 30,
-  "storageLimitMb": 10240,
+  "storageLimitMb": 6000,
   "votesToStartRecording": 2,
   "announceRecordingStatus": true,
   "startRecordingOnGameStart": {

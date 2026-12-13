@@ -35,4 +35,4 @@ more strictly (84 vs 139; a pass here must travel 4 m). Entries, exits and turno
 - Changes are judged by resampling 45 s blocks of play. One game per side only shows large changes; pool more games.
 - The score (playing from ahead or behind), opponent strength and extra time are not separated out.
 - The replay mod has no B1572 build and is disabled on every server, so games since the 2026-12-08 update have only the CSV
-  until `plugins/OPLReplayRecorder` is on that server. It records the same format (Testing/Dev Server since 2026-12-13).
+  until `plugins/OPLReplayRecorder` is on that server. It records the same format (League, League 2 and Testing/Dev Server since 2026-12-13).

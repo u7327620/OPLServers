@@ -16,6 +16,8 @@ Settings come from PuckReplayMod's `/config/puck_replay_mod_config.json`, read o
 `startRecordingOnGameStart.enabled` / `.minimumPlayersRequired` (bots don't count), and
 `endRecordingOnGameEnd.minimumReplayTimeSeconds`. With no config file it records every game with at least 1 player.
 
+League and League 2 use `storageLimitMb` 6000, because their disks are limited to 10,000 MB (the old 10240 would never prune).
+
 Replays hold player names and Steam IDs. Never commit them (`*.puckreplay` is gitignored).
 
 ## Build
