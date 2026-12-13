@@ -73,7 +73,7 @@ Starting a server updates the game itself (`AUTO_UPDATE=1`); there is no way bac
   No server IPs/addresses in it (public repo, owner's preference). `servers.ps1` prints them but never saves them.
 - `api.env`: `API_KEY` and `PANEL_ADDRESS`. Secret and gitignored. **Never read, print or commit it, and never write
   the panel address into any tracked file.** The scripts load it.
-- `tools\match-analyzer\`: compares games from `.puckreplay` files (see its README). Reports go to `match-reports\` (gitignored).
+- The match analyzer (compares games from `.puckreplay` files) moved to its own private repo, `opl-match-analyzer`, on 2026-12-13.
 - `plugins\OPLReplayRecorder\`: source of our B1572 replay recorder plugin (see its README). Live on League, League 2
   and the Testing/Dev Server since 2026-12-13. Replays land in `/PuckReplayMod/Replays/`.
 - `mirror\`: local copies of server files, committed to git for history and diffs. Always `pull` before editing,

@@ -2,7 +2,7 @@
 
 Server-only plugin that records every game to a `.puckreplay` file. It replaces the recording half of the Workshop mod
 PuckReplayMod (3726818657), which can't load on B1572. Files are in the same format, so the mod's own loader and
-`tools\match-analyzer` read them. There is no replay viewer, no voting and no manual start.
+the match analyzer (separate repo, `opl-match-analyzer`) read them. There is no replay viewer, no voting and no manual start.
 
 - Starts when a game leaves warmup, stops at game over, on a return to warmup, or when the server stops.
 - Saves to `/PuckReplayMod/Replays/server_replay_<UTC date>_<UTC time>.puckreplay`, about 2 MB per minute of 5v5.
