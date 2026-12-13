@@ -1,0 +1,28 @@
+<Project>
+  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+  <!-- Managed: the installed dedicated server's managed folder. Live: folder with Puck.dll and Puck.Core.dll copied from a
+       live server (/Puck_Data/Managed), so the build matches what the servers run. -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>OPLReplayRecorder</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Managed>C:\Program Files (x86)\Steam\steamapps\common\Puck Dedicated Server\Puck_Data\Managed</Managed>
+    <Live>$(Managed)</Live>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Plugin.cs;Recorder.cs;ReplayWriter.cs" />
+    <Reference Include="$(Managed)\*.dll" Exclude="$(Managed)\Puck.dll;$(Managed)\Puck.Core.dll" Private="false" />
+    <Reference Include="$(Live)\Puck.dll;$(Live)\Puck.Core.dll" Private="false" />
+  </ItemGroup>
+  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
+  <!-- No targeting pack needed: the framework DLLs come from the game folder. -->
+  <Target Name="GetReferenceAssemblyPaths" />
+  <Target Name="_HandlePackageFileConflicts" />
+</Project>

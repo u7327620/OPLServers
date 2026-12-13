@@ -212,7 +212,7 @@ def load(path):
         if p:
             players[p["client_id"]] = p
 
-    while buf[r.p:r.p + 4] == b"RCH1":
+    while buf[r.p:r.p + 4] == b"RCH1" and len(buf) - r.p >= 40:
         r.p += 4
         _, _, count = r.get("3i")
         comp = enc = crc = 0
@@ -220,6 +220,8 @@ def load(path):
             comp, enc, stored, size, crc = r.get("4iI")
         else:
             stored = size = r.get("i")
+        if r.p + stored > len(buf):  # recording cut short by a crash: keep the whole chunks
+            break
         data = buf[r.p:r.p + stored]
         r.p += stored
         if comp:

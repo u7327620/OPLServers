@@ -244,7 +244,7 @@ def build(before, after, names):
         for w, grp in zip("ab", groups):
             c = Counter((p["src"], p["dst"]) for g in grp for p in g.passes if p["team"] == sides[g.path])
             pairs.append(c)
-        top = sorted(set(pairs[0]) | set(pairs[1]), key=lambda k: -(pairs[0][k] + pairs[1][k]))[:8]
+        top = sorted(set(pairs[0]) | set(pairs[1]), key=lambda k: (-(pairs[0][k] + pairs[1][k]), k))[:8]
         teams.append(dict(name=name, rosters=[[roster(g, sides[g.path]) for g in grp] for grp in groups], rows=rows, maps=maps,
                           shots=[[dict(x=s["x"], z=s["z"], who=s["who"], goal=s["goal"], speed=s["speed"]) for g in grp
                                   for s in g.shots if s["team"] == sides[g.path]] for grp in groups],

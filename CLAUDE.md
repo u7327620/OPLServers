@@ -74,6 +74,8 @@ Starting a server updates the game itself (`AUTO_UPDATE=1`); there is no way bac
 - `api.env`: `API_KEY` and `PANEL_ADDRESS`. Secret and gitignored. **Never read, print or commit it, and never write
   the panel address into any tracked file.** The scripts load it.
 - `tools\match-analyzer\`: compares games from `.puckreplay` files (see its README). Reports go to `match-reports\` (gitignored).
+- `plugins\OPLReplayRecorder\`: source of our B1572 replay recorder plugin (see its README). Live on the Testing/Dev Server
+  since 2026-12-13. Replays land in `/PuckReplayMod/Replays/`.
 - `mirror\`: local copies of server files, committed to git for history and diffs. Always `pull` before editing,
   because the live file may have changed in the panel.
 

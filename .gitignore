@@ -31,3 +31,7 @@ match-reports/
 mirror/**/stats/
 mirror/**/PuckReplayMod/
 __pycache__/
+
+# Plugin build output
+plugins/**/obj/
+plugins/**/bin/
