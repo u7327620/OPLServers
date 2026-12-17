@@ -57,11 +57,11 @@ DomaGoaliePracTough) were packed into `.tar.gz` archives on 2026-12-08..10 on Le
 
 | | League 1 | Pugs 1 | Public 1 | Pugs 2 |
 |---|---|---|---|---|
-| SingleGoalieDoma | ✅ (`/Plugins/SingleGoalie/`) | **empty folder, not loaded** | ✅ | ✅ |
+| SingleGoalieDoma | ✅ (`/Plugins/SingleGoalie/`) | ✅ since 2026-12-17 (`/Plugins/SingleGoalieDoma/`) | ✅ | ✅ |
 | Old OPL plugins | archived | archived | archived | `.dll.disabled` since 2026-12-08 |
 | SmartAIGoalies | – | – | – | `.dll.disabled` |
 
-**SingleGoalieDoma builds:** since 2026-12-12 Pugs 2, League 1, League 2 and Public 1 all run the same patched build (sha256 `bb330c3e...`;
+**SingleGoalieDoma builds:** since 2026-12-12 Pugs 2, League 1, League 2 and Public 1 (and Pugs 1 since 2026-12-17) all run the same patched build (sha256 `bb330c3e...`;
 it logs `AI goalie rules active, no delay` and `Goalie practice ready`). It has the goalie rules below plus hard goalie practice (`/gp`, F6 menu),
 which reads `/config/HardGoaliePractice.json`. The build before it, without practice, is `0c86f0b8...`. They replaced the original 2.0.0 (`0a2de27a...`), which counts MaxPractice's AI goalies as real goalies, so a lone goalie doesn't switch sides while an AI goalie is on the ice.
 
@@ -95,7 +95,7 @@ The rest are **on** on all 4: 3501446576 ruleset, 3646785422 MaxPractice, 368973
 | `maxpractice.json` `GoalieAIPersistDuringGame` | false | true |
 | `maxpractice.json` `EnableGoalieVoting` | false | true |
 | `HardGoaliePractice.json` `SingleGoalieAutoSwitchAlwaysEnabled` | false | true |
-| `SingleGoalieDoma.json` `SingleGoalieAutoSwitchAlwaysEnabled` | false | true (Pugs 1: no file) |
+| `SingleGoalieDoma.json` `SingleGoalieAutoSwitchAlwaysEnabled` | false | true |
 
 ## Ruleset: `oomtm450_ruleset_serverconfig.json`
 

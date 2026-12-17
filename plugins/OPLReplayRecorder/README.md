@@ -20,6 +20,13 @@ League and League 2 use `storageLimitMb` 6000, because their disks are limited t
 
 Replays hold player names and Steam IDs. Never commit them (`*.puckreplay` is gitignored).
 
+## Public replay list
+
+League match replays are shared publicly in the Google Drive folder
+[OPL S5 Replays](https://drive.google.com/drive/folders/1lganpF5uXWffEvudsmbSWopbXSXxMZTM?usp=drive_link)
+(subfolders `Division 1` and `Division 2`). It's owned by the `oplstatsshare` account, anyone with the link can
+view it, and uploads are manual: nothing here writes to it.
+
 ## Build
 
 Copy `/Puck_Data/Managed/Puck.dll` and `Puck.Core.dll` from a live server into one folder, then from this folder:

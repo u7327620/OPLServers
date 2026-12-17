@@ -1,0 +1,6 @@
+{
+    "EnableSingleGoalieAutoSwitch": true,
+    "SingleGoalieAutoSwitchAlwaysEnabled": false,
+    "SingleGoalieAutoSwitchZThreshold": 2.0,
+    "SingleGoalieAutoSwitchFrameInterval": 4
+}

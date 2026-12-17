@@ -76,6 +76,8 @@ Starting a server updates the game itself (`AUTO_UPDATE=1`); there is no way bac
 - The match analyzer (compares games from `.puckreplay` files) moved to its own private repo, `opl-match-analyzer`, on 2026-12-13.
 - `plugins\OPLReplayRecorder\`: source of our B1572 replay recorder plugin (see its README). Live on League, League 2
   and the Testing/Dev Server since 2026-12-13. Replays land in `/PuckReplayMod/Replays/`.
+- Public match replays list (Google Drive, "OPL S5 Replays", owned by `oplstatsshare`, view-only for us):
+  https://drive.google.com/drive/folders/1lganpF5uXWffEvudsmbSWopbXSXxMZTM?usp=drive_link
 - `mirror\`: local copies of server files, committed to git for history and diffs. Always `pull` before editing,
   because the live file may have changed in the panel.
 
@@ -94,7 +96,7 @@ loaded where is in `docs/running-mods-2026-12-11.md`.
 
 Since the B1572 update almost everything runs as Workshop mods (OPLSkating, CompetitiveAdjustments, OPLServerBanners,
 ...). The old OPL plugin DLLs are archived as `.tar.gz` in `/Plugins/` on League 1, Pugs 1 and Public 1; only
-SingleGoalieDoma is a live plugin there (Pugs 1's folder is empty). On Pugs 2 they are all renamed `.dll.disabled`, and it runs a fixed SingleGoalieDoma build (as do League 1, League 2 and Public 1). So
+SingleGoalieDoma is a live plugin there (Pugs 1 since 2026-12-17). On Pugs 2 they are all renamed `.dll.disabled`, and it runs a fixed SingleGoalieDoma build (as do League 1, League 2, Public 1 and Pugs 1). So
 no running server loads them, and their `/config/<Plugin>/` folders below are left on disk but unused.
 
 - `/server_config.json`: main server config (name, port, password, Workshop mod list). `/public_game_mode_config.json`
